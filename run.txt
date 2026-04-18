@@ -1,0 +1,6 @@
+run bài :  python -m uvicorn api.main:app --reload
+
+- Sử dụng postman để test
+- Khi có Data sử dụng pymongos MongoDB để lưu và sử dụng React hiển thị 
+
+-> http://127.0.0.1:8000/docs
